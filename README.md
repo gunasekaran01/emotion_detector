@@ -1,1 +1,1 @@
-# emotion_detector
+# emotion-detector
