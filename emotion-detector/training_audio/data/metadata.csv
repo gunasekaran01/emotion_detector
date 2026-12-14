@@ -1,0 +1,937 @@
+file_name,speaker_id,gender,age,region,sentence_id,emotion,transcript,duration_sec
+01_01_ang.wav,1,male,23,western,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.221
+01_01_hap.wav,1,male,23,western,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.965
+01_01_neu.wav,1,male,23,western,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.435
+01_01_sad.wav,1,male,23,western,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.859
+01_02_ang.wav,1,male,23,western,2,angry,இண்டைக்கு மழையா இருக்கு,2.859
+01_02_hap.wav,1,male,23,western,2,happy,இண்டைக்கு மழையா இருக்கு,3.328
+01_02_neu.wav,1,male,23,western,2,neutral,இண்டைக்கு மழையா இருக்கு,2.795
+01_02_sad.wav,1,male,23,western,2,sad,இண்டைக்கு மழையா இருக்கு,2.56
+01_03_ang.wav,1,male,23,western,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.648
+01_03_hap.wav,1,male,23,western,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.563
+01_03_neu.wav,1,male,23,western,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.52
+01_03_sad.wav,1,male,23,western,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.243
+01_04_ang.wav,1,male,23,western,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,3.349
+01_04_hap.wav,1,male,23,western,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,3.264
+01_04_neu.wav,1,male,23,western,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,3.136
+01_04_sad.wav,1,male,23,western,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.008
+01_05_ang.wav,1,male,23,western,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,3.819
+01_05_hap.wav,1,male,23,western,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.883
+01_05_neu.wav,1,male,23,western,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,3.947
+01_05_sad.wav,1,male,23,western,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,3.669
+01_06_ang.wav,1,male,23,western,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.413
+01_06_hap.wav,1,male,23,western,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.752
+01_06_neu.wav,1,male,23,western,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.328
+01_06_sad.wav,1,male,23,western,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.477
+01_07_ang.wav,1,male,23,western,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.008
+01_07_hap.wav,1,male,23,western,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.285
+01_07_neu.wav,1,male,23,western,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.925
+01_07_sad.wav,1,male,23,western,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.2
+01_08_ang.wav,1,male,23,western,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.88
+01_08_hap.wav,1,male,23,western,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,2.923
+01_08_neu.wav,1,male,23,western,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,3.733
+01_08_sad.wav,1,male,23,western,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.709
+01_09_ang.wav,1,male,23,western,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.667
+01_09_hap.wav,1,male,23,western,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.264
+01_09_neu.wav,1,male,23,western,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.88
+01_09_sad.wav,1,male,23,western,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.859
+02_01_ang.wav,2,female,25,western,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.856
+02_01_hap.wav,2,female,25,western,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.738
+02_01_neu.wav,2,female,25,western,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.183
+02_01_sad.wav,2,female,25,western,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.879
+02_02_ang.wav,2,female,25,western,2,angry,இண்டைக்கு மழையா இருக்கு,2.81
+02_02_hap.wav,2,female,25,western,2,happy,இண்டைக்கு மழையா இருக்கு,2.577
+02_02_neu.wav,2,female,25,western,2,neutral,இண்டைக்கு மழையா இருக்கு,2.206
+02_02_sad.wav,2,female,25,western,2,sad,இண்டைக்கு மழையா இருக்கு,2.67
+02_03_ang.wav,2,female,25,western,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.485
+02_03_hap.wav,2,female,25,western,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.344
+02_03_neu.wav,2,female,25,western,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.159
+02_03_sad.wav,2,female,25,western,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.833
+02_04_ang.wav,2,female,25,western,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,2.531
+02_04_hap.wav,2,female,25,western,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,4.017
+02_04_neu.wav,2,female,25,western,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,2.438
+02_04_sad.wav,2,female,25,western,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.297
+02_05_ang.wav,2,female,25,western,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,2.902
+02_05_hap.wav,2,female,25,western,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.506
+02_05_neu.wav,2,female,25,western,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,1.997
+02_05_sad.wav,2,female,25,western,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,3.251
+02_06_ang.wav,2,female,25,western,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.322
+02_06_hap.wav,2,female,25,western,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.786
+02_06_neu.wav,2,female,25,western,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.485
+02_06_sad.wav,2,female,25,western,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.926
+02_07_ang.wav,2,female,25,western,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.181
+02_07_hap.wav,2,female,25,western,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.994
+02_07_neu.wav,2,female,25,western,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.995
+02_07_sad.wav,2,female,25,western,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.344
+02_08_ang.wav,2,female,25,western,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.415
+02_08_hap.wav,2,female,25,western,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,2.74
+02_08_neu.wav,2,female,25,western,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,2.183
+02_08_sad.wav,2,female,25,western,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.577
+02_09_ang.wav,2,female,25,western,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.276
+02_09_hap.wav,2,female,25,western,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.181
+02_09_neu.wav,2,female,25,western,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.577
+02_09_sad.wav,2,female,25,western,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.46
+03_01_ang.wav,3,male,23,eastern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.221
+03_01_hap.wav,3,male,23,eastern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.203
+03_01_neu.wav,3,male,23,eastern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.565
+03_01_sad.wav,3,male,23,eastern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.307
+03_02_ang.wav,3,male,23,eastern,2,angry,இண்டைக்கு மழையா இருக்கு,3.157
+03_02_hap.wav,3,male,23,eastern,2,happy,இண்டைக்கு மழையா இருக்கு,3.584
+03_02_neu.wav,3,male,23,eastern,2,neutral,இண்டைக்கு மழையா இருக்கு,3.2
+03_02_sad.wav,3,male,23,eastern,2,sad,இண்டைக்கு மழையா இருக்கு,2.859
+03_03_ang.wav,3,male,23,eastern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,4.16
+03_03_hap.wav,3,male,23,eastern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,4.523
+03_03_neu.wav,3,male,23,eastern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.2
+03_03_sad.wav,3,male,23,eastern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.859
+03_04_ang.wav,3,male,23,eastern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,3.456
+03_04_hap.wav,3,male,23,eastern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,4.416
+03_04_neu.wav,3,male,23,eastern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,4.203
+03_04_sad.wav,3,male,23,eastern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.989
+03_05_ang.wav,3,male,23,eastern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,3.285
+03_05_hap.wav,3,male,23,eastern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.84
+03_05_neu.wav,3,male,23,eastern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,3.435
+03_05_sad.wav,3,male,23,eastern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,3.669
+03_06_ang.wav,3,male,23,eastern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.709
+03_06_hap.wav,3,male,23,eastern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,4.032
+03_06_neu.wav,3,male,23,eastern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,4.16
+03_06_sad.wav,3,male,23,eastern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.965
+03_07_ang.wav,3,male,23,eastern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.221
+03_07_hap.wav,3,male,23,eastern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.459
+03_07_neu.wav,3,male,23,eastern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.181
+03_07_sad.wav,3,male,23,eastern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.16
+03_08_ang.wav,3,male,23,eastern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,3.712
+03_08_hap.wav,3,male,23,eastern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,4.309
+03_08_neu.wav,3,male,23,eastern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,3.136
+03_08_sad.wav,3,male,23,eastern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.901
+03_09_ang.wav,3,male,23,eastern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.115
+03_09_hap.wav,3,male,23,eastern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,4.267
+03_09_neu.wav,3,male,23,eastern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.435
+03_09_sad.wav,3,male,23,eastern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.115
+04_01_ang.wav,4,male,22,eastern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.416
+04_01_hap.wav,4,male,22,eastern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.84
+04_01_neu.wav,4,male,22,eastern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.539
+04_01_sad.wav,4,male,22,eastern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.032
+04_02_ang.wav,4,male,22,eastern,2,angry,இண்டைக்கு மழையா இருக்கு,2.88
+04_02_hap.wav,4,male,22,eastern,2,happy,இண்டைக்கு மழையா இருக்கு,2.965
+04_02_neu.wav,4,male,22,eastern,2,neutral,இண்டைக்கு மழையா இருக்கு,2.56
+04_02_sad.wav,4,male,22,eastern,2,sad,இண்டைக்கு மழையா இருக்கு,3.029
+04_03_ang.wav,4,male,22,eastern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,4.075
+04_03_hap.wav,4,male,22,eastern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.944
+04_03_neu.wav,4,male,22,eastern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.901
+04_03_sad.wav,4,male,22,eastern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.603
+04_04_ang.wav,4,male,22,eastern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,2.816
+04_04_hap.wav,4,male,22,eastern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,3.605
+04_04_neu.wav,4,male,22,eastern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,2.603
+04_04_sad.wav,4,male,22,eastern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.605
+04_05_ang.wav,4,male,22,eastern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,3.243
+04_05_hap.wav,4,male,22,eastern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.691
+04_05_neu.wav,4,male,22,eastern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,3.072
+04_05_sad.wav,4,male,22,eastern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,2.688
+04_06_ang.wav,4,male,22,eastern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.688
+04_06_hap.wav,4,male,22,eastern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.2
+04_06_neu.wav,4,male,22,eastern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.581
+04_06_sad.wav,4,male,22,eastern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.453
+04_07_ang.wav,4,male,22,eastern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.52
+04_07_hap.wav,4,male,22,eastern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.776
+04_07_neu.wav,4,male,22,eastern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.349
+04_07_sad.wav,4,male,22,eastern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.965
+04_08_ang.wav,4,male,22,eastern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.88
+04_08_hap.wav,4,male,22,eastern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,3.264
+04_08_neu.wav,4,male,22,eastern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,2.837
+04_08_sad.wav,4,male,22,eastern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,3.2
+04_09_ang.wav,4,male,22,eastern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.347
+04_09_hap.wav,4,male,22,eastern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.307
+04_09_neu.wav,4,male,22,eastern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.731
+04_09_sad.wav,4,male,22,eastern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.136
+05_01_ang.wav,5,female,22,western,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,5.632
+05_01_hap.wav,5,female,22,western,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,6.4
+05_01_neu.wav,5,female,22,western,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.779
+05_01_sad.wav,5,female,22,western,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.437
+05_02_ang.wav,5,female,22,western,2,angry,இண்டைக்கு மழையா இருக்கு,3.669
+05_02_hap.wav,5,female,22,western,2,happy,இண்டைக்கு மழையா இருக்கு,4.416
+05_02_neu.wav,5,female,22,western,2,neutral,இண்டைக்கு மழையா இருக்கு,4.16
+05_02_sad.wav,5,female,22,western,2,sad,இண்டைக்கு மழையா இருக்கு,3.093
+05_03_ang.wav,5,female,22,western,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.731
+05_03_hap.wav,5,female,22,western,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,4.949
+05_03_neu.wav,5,female,22,western,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.136
+05_03_sad.wav,5,female,22,western,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.901
+05_04_ang.wav,5,female,22,western,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,3.861
+05_04_hap.wav,5,female,22,western,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,4.395
+05_04_neu.wav,5,female,22,western,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,3.499
+05_04_sad.wav,5,female,22,western,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,4.075
+05_05_ang.wav,5,female,22,western,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,3.883
+05_05_hap.wav,5,female,22,western,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.861
+05_05_neu.wav,5,female,22,western,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,2.965
+05_05_sad.wav,5,female,22,western,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,4.011
+05_06_ang.wav,5,female,22,western,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.307
+05_06_hap.wav,5,female,22,western,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.904
+05_06_neu.wav,5,female,22,western,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.581
+05_06_sad.wav,5,female,22,western,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.2
+05_07_ang.wav,5,female,22,western,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.584
+05_07_hap.wav,5,female,22,western,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.904
+05_07_neu.wav,5,female,22,western,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.392
+05_07_sad.wav,5,female,22,western,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.669
+05_08_ang.wav,5,female,22,western,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,3.52
+05_08_hap.wav,5,female,22,western,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,4.096
+05_08_neu.wav,5,female,22,western,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,3.285
+05_08_sad.wav,5,female,22,western,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,3.029
+05_09_ang.wav,5,female,22,western,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.669
+05_09_hap.wav,5,female,22,western,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.989
+05_09_neu.wav,5,female,22,western,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.624
+05_09_sad.wav,5,female,22,western,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.285
+06_01_ang.wav,6,female,27,eastern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.618
+06_01_hap.wav,6,female,27,eastern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.378
+06_01_neu.wav,6,female,27,eastern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.138
+06_01_sad.wav,6,female,27,eastern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.098
+06_02_ang.wav,6,female,27,eastern,2,angry,இண்டைக்கு மழையா இருக்கு,2.018
+06_02_hap.wav,6,female,27,eastern,2,happy,இண்டைக்கு மழையா இருக்கு,1.918
+06_02_neu.wav,6,female,27,eastern,2,neutral,இண்டைக்கு மழையா இருக்கு,1.058
+06_02_sad.wav,6,female,27,eastern,2,sad,இண்டைக்கு மழையா இருக்கு,1.718
+06_03_ang.wav,6,female,27,eastern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,1.978
+06_03_hap.wav,6,female,27,eastern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.838
+06_03_neu.wav,6,female,27,eastern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,1.498
+06_03_sad.wav,6,female,27,eastern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.618
+06_04_ang.wav,6,female,27,eastern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,1.938
+06_04_hap.wav,6,female,27,eastern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,2.498
+06_04_neu.wav,6,female,27,eastern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,1.458
+06_04_sad.wav,6,female,27,eastern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,2.098
+06_05_ang.wav,6,female,27,eastern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,1.818
+06_05_hap.wav,6,female,27,eastern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,2.058
+06_05_neu.wav,6,female,27,eastern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,1.238
+06_05_sad.wav,6,female,27,eastern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,2.518
+06_06_ang.wav,6,female,27,eastern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.038
+06_06_hap.wav,6,female,27,eastern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.838
+06_06_neu.wav,6,female,27,eastern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,1.618
+06_06_sad.wav,6,female,27,eastern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.738
+06_07_ang.wav,6,female,27,eastern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.958
+06_07_hap.wav,6,female,27,eastern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.838
+06_07_neu.wav,6,female,27,eastern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,1.758
+06_07_sad.wav,6,female,27,eastern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.778
+06_08_ang.wav,6,female,27,eastern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.718
+06_08_hap.wav,6,female,27,eastern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,3.458
+06_08_neu.wav,6,female,27,eastern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,1.718
+06_08_sad.wav,6,female,27,eastern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.798
+06_09_ang.wav,6,female,27,eastern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.278
+06_09_hap.wav,6,female,27,eastern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.718
+06_09_neu.wav,6,female,27,eastern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,1.478
+06_09_sad.wav,6,female,27,eastern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.018
+07_01_ang.wav,7,male,23,eastern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.074
+07_01_hap.wav,7,male,23,eastern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.554
+07_01_neu.wav,7,male,23,eastern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.753
+07_01_sad.wav,7,male,23,eastern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.614
+07_02_ang.wav,7,male,23,eastern,2,angry,இண்டைக்கு மழையா இருக்கு,1.913
+07_02_hap.wav,7,male,23,eastern,2,happy,இண்டைக்கு மழையா இருக்கு,2.733
+07_02_neu.wav,7,male,23,eastern,2,neutral,இண்டைக்கு மழையா இருக்கு,2.933
+07_02_sad.wav,7,male,23,eastern,2,sad,இண்டைக்கு மழையா இருக்கு,2.333
+07_03_ang.wav,7,male,23,eastern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,1.573
+07_03_hap.wav,7,male,23,eastern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.014
+07_03_neu.wav,7,male,23,eastern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.353
+07_03_sad.wav,7,male,23,eastern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.174
+07_04_ang.wav,7,male,23,eastern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,2.094
+07_04_hap.wav,7,male,23,eastern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,3.454
+07_04_neu.wav,7,male,23,eastern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,2.674
+07_04_sad.wav,7,male,23,eastern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,2.893
+07_05_ang.wav,7,male,23,eastern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,1.933
+07_05_hap.wav,7,male,23,eastern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,2.773
+07_05_neu.wav,7,male,23,eastern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,3.034
+07_05_sad.wav,7,male,23,eastern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,3.273
+07_06_ang.wav,7,male,23,eastern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.014
+07_06_hap.wav,7,male,23,eastern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.674
+07_06_neu.wav,7,male,23,eastern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,1.913
+07_06_sad.wav,7,male,23,eastern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.054
+07_07_ang.wav,7,male,23,eastern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.733
+07_07_hap.wav,7,male,23,eastern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.853
+07_07_neu.wav,7,male,23,eastern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.674
+07_07_sad.wav,7,male,23,eastern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.034
+07_08_ang.wav,7,male,23,eastern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,1.994
+07_08_hap.wav,7,male,23,eastern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,2.454
+07_08_neu.wav,7,male,23,eastern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,1.794
+07_08_sad.wav,7,male,23,eastern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.393
+07_09_ang.wav,7,male,23,eastern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,1.893
+07_09_hap.wav,7,male,23,eastern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.114
+07_09_neu.wav,7,male,23,eastern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.193
+07_09_sad.wav,7,male,23,eastern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.014
+08_01_ang.wav,8,female,23,eastern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,1.958
+08_01_hap.wav,8,female,23,eastern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.418
+08_01_neu.wav,8,female,23,eastern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.358
+08_01_sad.wav,8,female,23,eastern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,1.498
+08_02_ang.wav,8,female,23,eastern,2,angry,இண்டைக்கு மழையா இருக்கு,1.898
+08_02_hap.wav,8,female,23,eastern,2,happy,இண்டைக்கு மழையா இருக்கு,1.818
+08_02_neu.wav,8,female,23,eastern,2,neutral,இண்டைக்கு மழையா இருக்கு,1.818
+08_02_sad.wav,8,female,23,eastern,2,sad,இண்டைக்கு மழையா இருக்கு,2.418
+08_03_ang.wav,8,female,23,eastern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.538
+08_03_hap.wav,8,female,23,eastern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.578
+08_03_neu.wav,8,female,23,eastern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.698
+08_03_sad.wav,8,female,23,eastern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.978
+08_04_ang.wav,8,female,23,eastern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,2.738
+08_04_hap.wav,8,female,23,eastern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,3.338
+08_04_neu.wav,8,female,23,eastern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,2.978
+08_04_sad.wav,8,female,23,eastern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,2.218
+08_05_ang.wav,8,female,23,eastern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,1.958
+08_05_hap.wav,8,female,23,eastern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.278
+08_05_neu.wav,8,female,23,eastern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,2.538
+08_05_sad.wav,8,female,23,eastern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,2.778
+08_06_ang.wav,8,female,23,eastern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.358
+08_06_hap.wav,8,female,23,eastern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.858
+08_06_neu.wav,8,female,23,eastern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.058
+08_06_sad.wav,8,female,23,eastern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.478
+08_07_ang.wav,8,female,23,eastern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.618
+08_07_hap.wav,8,female,23,eastern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.818
+08_07_neu.wav,8,female,23,eastern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.278
+08_07_sad.wav,8,female,23,eastern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.258
+08_08_ang.wav,8,female,23,eastern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.078
+08_08_hap.wav,8,female,23,eastern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,2.278
+08_08_neu.wav,8,female,23,eastern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,2.038
+08_08_sad.wav,8,female,23,eastern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,1.638
+08_09_ang.wav,8,female,23,eastern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,1.598
+08_09_hap.wav,8,female,23,eastern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.058
+08_09_neu.wav,8,female,23,eastern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.078
+08_09_sad.wav,8,female,23,eastern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,1.958
+09_01_ang.wav,9,female,23,northern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.709
+09_01_hap.wav,9,female,23,northern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.923
+09_01_neu.wav,9,female,23,northern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,1.92
+09_01_sad.wav,9,female,23,northern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,2.197
+09_02_ang.wav,9,female,23,northern,2,angry,இண்டைக்கு மழையா இருக்கு,2.539
+09_02_hap.wav,9,female,23,northern,2,happy,இண்டைக்கு மழையா இருக்கு,2.325
+09_02_neu.wav,9,female,23,northern,2,neutral,இண்டைக்கு மழையா இருக்கு,1.835
+09_02_sad.wav,9,female,23,northern,2,sad,இண்டைக்கு மழையா இருக்கு,2.389
+09_03_ang.wav,9,female,23,northern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,1.707
+09_03_hap.wav,9,female,23,northern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.112
+09_03_neu.wav,9,female,23,northern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.069
+09_03_sad.wav,9,female,23,northern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,2.133
+09_04_ang.wav,9,female,23,northern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,2.005
+09_04_hap.wav,9,female,23,northern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,2.56
+09_04_neu.wav,9,female,23,northern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,2.155
+09_04_sad.wav,9,female,23,northern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.051
+09_06_ang.wav,9,female,23,northern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.197
+09_06_hap.wav,9,female,23,northern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.24
+09_06_neu.wav,9,female,23,northern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.283
+09_06_sad.wav,9,female,23,northern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,2.005
+09_07_ang.wav,9,female,23,northern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.413
+09_07_hap.wav,9,female,23,northern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.837
+09_07_neu.wav,9,female,23,northern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.731
+09_07_sad.wav,9,female,23,northern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,2.581
+09_08_ang.wav,9,female,23,northern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.624
+09_08_hap.wav,9,female,23,northern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,2.261
+09_08_neu.wav,9,female,23,northern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,2.091
+09_08_sad.wav,9,female,23,northern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,2.432
+09_09_ang.wav,9,female,23,northern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.944
+09_09_hap.wav,9,female,23,northern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.517
+09_09_neu.wav,9,female,23,northern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.091
+09_09_sad.wav,9,female,23,northern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.731
+10_01_ang.wav,10,female,23,northern,1,angry,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.298
+10_01_hap.wav,10,female,23,northern,1,happy,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.436
+10_01_neu.wav,10,female,23,northern,1,neutral,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,4.051
+10_01_sad.wav,10,female,23,northern,1,sad,நான் இன்று மாலை வீட்டுக்கு செல்கிறேன்,3.69
+10_02_ang.wav,10,female,23,northern,2,angry,இண்டைக்கு மழையா இருக்கு,2.315
+10_02_hap.wav,10,female,23,northern,2,happy,இண்டைக்கு மழையா இருக்கு,3.43
+10_02_neu.wav,10,female,23,northern,2,neutral,இண்டைக்கு மழையா இருக்கு,2.893
+10_02_sad.wav,10,female,23,northern,2,sad,இண்டைக்கு மழையா இருக்கு,2.818
+10_03_ang.wav,10,female,23,northern,3,angry,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.742
+10_03_hap.wav,10,female,23,northern,3,happy,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.72
+10_03_neu.wav,10,female,23,northern,3,neutral,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,3.63
+10_03_sad.wav,10,female,23,northern,3,sad,நாங்க நல்லபடியாக செய்துமுடித்துள்ளோம்,4.224
+10_04_ang.wav,10,female,23,northern,4,angry,எப்போதும் தாமதமாக வராதீர்கள்,3.155
+10_04_hap.wav,10,female,23,northern,4,happy,எப்போதும் தாமதமாக வராதீர்கள்,3.624
+10_04_neu.wav,10,female,23,northern,4,neutral,எப்போதும் தாமதமாக வராதீர்கள்,4.157
+10_04_sad.wav,10,female,23,northern,4,sad,எப்போதும் தாமதமாக வராதீர்கள்,3.677
+10_05_ang.wav,10,female,23,northern,5,angry,நான் உன்னை காதலிக்கிறேன் அன்பே,3.216
+10_05_hap.wav,10,female,23,northern,5,happy,நான் உன்னை காதலிக்கிறேன் அன்பே,3.127
+10_05_neu.wav,10,female,23,northern,5,neutral,நான் உன்னை காதலிக்கிறேன் அன்பே,4.087
+10_05_sad.wav,10,female,23,northern,5,sad,நான் உன்னை காதலிக்கிறேன் அன்பே,3.137
+10_06_ang.wav,10,female,23,northern,6,angry,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.136
+10_06_hap.wav,10,female,23,northern,6,happy,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.639
+10_06_neu.wav,10,female,23,northern,6,neutral,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.79
+10_06_sad.wav,10,female,23,northern,6,sad,அந்த செய்தித்தாளை இங்கு வையுங்கள்,3.217
+10_07_ang.wav,10,female,23,northern,7,angry,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.931
+10_07_hap.wav,10,female,23,northern,7,happy,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,4.036
+10_07_neu.wav,10,female,23,northern,7,neutral,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,5.23
+10_07_sad.wav,10,female,23,northern,7,sad,இந்த நோயாளியின் உடல்நிலை எப்படி இருக்கிறது ?,3.595
+10_08_ang.wav,10,female,23,northern,8,angry,இப்ப உனக்கு என்ன பிரச்சனை ?,2.821
+10_08_hap.wav,10,female,23,northern,8,happy,இப்ப உனக்கு என்ன பிரச்சனை ?,3.154
+10_08_neu.wav,10,female,23,northern,8,neutral,இப்ப உனக்கு என்ன பிரச்சனை ?,2.847
+10_08_sad.wav,10,female,23,northern,8,sad,இப்ப உனக்கு என்ன பிரச்சனை ?,3.189
+10_09_ang.wav,10,female,23,northern,9,angry,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.09
+10_09_hap.wav,10,female,23,northern,9,happy,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.946
+10_09_neu.wav,10,female,23,northern,9,neutral,உனக்கு யாரை ரொம்ப பிடிக்கும்?,2.694
+10_09_sad.wav,10,female,23,northern,9,sad,உனக்கு யாரை ரொம்ப பிடிக்கும்?,3.622
+11_10_ang.wav,11,male,25,western,10,angry,என் பையை திருப்பிக் கொடு.,1.606
+11_10_fea.wav,11,male,25,western,10,fear,என் பையை திருப்பிக் கொடு.,1.556
+11_10_hap.wav,11,male,25,western,10,happy,என் பையை திருப்பிக் கொடு.,2.635
+11_10_neu.wav,11,male,25,western,10,neutral,என் பையை திருப்பிக் கொடு.,3.051
+11_10_sad.wav,11,male,25,western,10,sad,என் பையை திருப்பிக் கொடு.,1.973
+11_11_ang.wav,11,male,25,western,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,1.924
+11_11_fea.wav,11,male,25,western,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,1.864
+11_11_hap.wav,11,male,25,western,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.367
+11_11_neu.wav,11,male,25,western,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.765
+11_11_sad.wav,11,male,25,western,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.598
+11_12_ang.wav,11,male,25,western,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,1.948
+11_12_fea.wav,11,male,25,western,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,1.999
+11_12_hap.wav,11,male,25,western,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.956
+11_12_neu.wav,11,male,25,western,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,3.067
+11_12_sad.wav,11,male,25,western,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.426
+11_13_ang.wav,11,male,25,western,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,2.237
+11_13_fea.wav,11,male,25,western,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.369
+11_13_hap.wav,11,male,25,western,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.228
+11_13_neu.wav,11,male,25,western,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.642
+11_13_sad.wav,11,male,25,western,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.485
+11_14_ang.wav,11,male,25,western,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,1.942
+11_14_fea.wav,11,male,25,western,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.379
+11_14_hap.wav,11,male,25,western,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,1.998
+11_14_neu.wav,11,male,25,western,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.63
+11_14_sad.wav,11,male,25,western,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.516
+11_15_ang.wav,11,male,25,western,15,angry,புத்தகம் மேசையில் உள்ளது.,1.779
+11_15_fea.wav,11,male,25,western,15,fear,புத்தகம் மேசையில் உள்ளது.,1.909
+11_15_hap.wav,11,male,25,western,15,happy,புத்தகம் மேசையில் உள்ளது.,1.888
+11_15_neu.wav,11,male,25,western,15,neutral,புத்தகம் மேசையில் உள்ளது.,3.07
+11_15_sad.wav,11,male,25,western,15,sad,புத்தகம் மேசையில் உள்ளது.,2.575
+11_16_ang.wav,11,male,25,western,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.433
+11_16_fea.wav,11,male,25,western,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,1.894
+11_16_hap.wav,11,male,25,western,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.705
+11_16_neu.wav,11,male,25,western,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,3.617
+11_16_sad.wav,11,male,25,western,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.581
+11_17_ang.wav,11,male,25,western,17,angry,எனக்கு வழி தெரியவில்லை.,2.639
+11_17_fea.wav,11,male,25,western,17,fear,எனக்கு வழி தெரியவில்லை.,2.011
+11_17_hap.wav,11,male,25,western,17,happy,எனக்கு வழி தெரியவில்லை.,2.24
+11_17_neu.wav,11,male,25,western,17,neutral,எனக்கு வழி தெரியவில்லை.,2.829
+11_17_sad.wav,11,male,25,western,17,sad,எனக்கு வழி தெரியவில்லை.,2.324
+11_18_ang.wav,11,male,25,western,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,1.868
+11_18_fea.wav,11,male,25,western,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.203
+11_18_hap.wav,11,male,25,western,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.046
+11_18_neu.wav,11,male,25,western,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,3.32
+11_18_sad.wav,11,male,25,western,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.169
+11_19_ang.wav,11,male,25,western,19,angry,அண்ணா எழுந்திருங்கள்,2.252
+11_19_fea.wav,11,male,25,western,19,fear,அண்ணா எழுந்திருங்கள்,1.968
+11_19_hap.wav,11,male,25,western,19,happy,அண்ணா எழுந்திருங்கள்,1.871
+11_19_neu.wav,11,male,25,western,19,neutral,அண்ணா எழுந்திருங்கள்,3.086
+11_19_sad.wav,11,male,25,western,19,sad,அண்ணா எழுந்திருங்கள்,2.522
+12_10_ang.wav,12,male,25,eastern,10,angry,என் பையை திருப்பிக் கொடு.,2.238
+12_10_fea.wav,12,male,25,eastern,10,fear,என் பையை திருப்பிக் கொடு.,2.31
+12_10_hap.wav,12,male,25,eastern,10,happy,என் பையை திருப்பிக் கொடு.,2.547
+12_10_neu.wav,12,male,25,eastern,10,neutral,என் பையை திருப்பிக் கொடு.,2.377
+12_10_sad.wav,12,male,25,eastern,10,sad,என் பையை திருப்பிக் கொடு.,2.571
+12_11_ang.wav,12,male,25,eastern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,2.546
+12_11_fea.wav,12,male,25,eastern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.83
+12_11_hap.wav,12,male,25,eastern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,3.025
+12_11_neu.wav,12,male,25,eastern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.543
+12_11_sad.wav,12,male,25,eastern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.413
+12_12_ang.wav,12,male,25,eastern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.251
+12_12_fea.wav,12,male,25,eastern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.02
+12_12_hap.wav,12,male,25,eastern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.704
+12_12_neu.wav,12,male,25,eastern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.604
+12_12_sad.wav,12,male,25,eastern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.418
+12_13_ang.wav,12,male,25,eastern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,2.457
+12_13_fea.wav,12,male,25,eastern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.061
+12_13_hap.wav,12,male,25,eastern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,3.18
+12_13_neu.wav,12,male,25,eastern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.575
+12_13_sad.wav,12,male,25,eastern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.264
+12_14_ang.wav,12,male,25,eastern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,2.104
+12_14_fea.wav,12,male,25,eastern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,1.901
+12_14_hap.wav,12,male,25,eastern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,3.157
+12_14_neu.wav,12,male,25,eastern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.4
+12_14_sad.wav,12,male,25,eastern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.16
+12_15_ang.wav,12,male,25,eastern,15,angry,புத்தகம் மேசையில் உள்ளது.,2.328
+12_15_fea.wav,12,male,25,eastern,15,fear,புத்தகம் மேசையில் உள்ளது.,1.874
+12_15_hap.wav,12,male,25,eastern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.887
+12_15_neu.wav,12,male,25,eastern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.463
+12_15_sad.wav,12,male,25,eastern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.376
+12_16_ang.wav,12,male,25,eastern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.524
+12_16_fea.wav,12,male,25,eastern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.149
+12_16_hap.wav,12,male,25,eastern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.637
+12_16_neu.wav,12,male,25,eastern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.909
+12_16_sad.wav,12,male,25,eastern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.601
+12_17_ang.wav,12,male,25,eastern,17,angry,எனக்கு வழி தெரியவில்லை.,2.078
+12_17_fea.wav,12,male,25,eastern,17,fear,எனக்கு வழி தெரியவில்லை.,2.219
+12_17_hap.wav,12,male,25,eastern,17,happy,எனக்கு வழி தெரியவில்லை.,2.768
+12_17_neu.wav,12,male,25,eastern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.505
+12_17_sad.wav,12,male,25,eastern,17,sad,எனக்கு வழி தெரியவில்லை.,2.125
+12_18_ang.wav,12,male,25,eastern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.21
+12_18_fea.wav,12,male,25,eastern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,1.973
+12_18_hap.wav,12,male,25,eastern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.671
+12_18_neu.wav,12,male,25,eastern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.62
+12_18_sad.wav,12,male,25,eastern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.159
+12_19_ang.wav,12,male,25,eastern,19,angry,அண்ணா எழுந்திருங்கள்,2.387
+12_19_fea.wav,12,male,25,eastern,19,fear,அண்ணா எழுந்திருங்கள்,1.846
+12_19_hap.wav,12,male,25,eastern,19,happy,அண்ணா எழுந்திருங்கள்,2.3
+12_19_neu.wav,12,male,25,eastern,19,neutral,அண்ணா எழுந்திருங்கள்,2.492
+12_19_sad.wav,12,male,25,eastern,19,sad,அண்ணா எழுந்திருங்கள்,1.756
+13_10_ang.wav,13,male,25,northern,10,angry,என் பையை திருப்பிக் கொடு.,1.896
+13_10_fea.wav,13,male,25,northern,10,fear,என் பையை திருப்பிக் கொடு.,3.162
+13_10_hap.wav,13,male,25,northern,10,happy,என் பையை திருப்பிக் கொடு.,2.196
+13_10_neu.wav,13,male,25,northern,10,neutral,என் பையை திருப்பிக் கொடு.,2.81
+13_10_sad.wav,13,male,25,northern,10,sad,என் பையை திருப்பிக் கொடு.,2.58
+13_11_ang.wav,13,male,25,northern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,1.744
+13_11_fea.wav,13,male,25,northern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.773
+13_11_hap.wav,13,male,25,northern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.756
+13_11_neu.wav,13,male,25,northern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,3.404
+13_11_sad.wav,13,male,25,northern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.75
+13_12_ang.wav,13,male,25,northern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,1.854
+13_12_fea.wav,13,male,25,northern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,4.438
+13_12_hap.wav,13,male,25,northern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.491
+13_12_neu.wav,13,male,25,northern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,3.063
+13_12_sad.wav,13,male,25,northern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,3.155
+13_13_ang.wav,13,male,25,northern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,2.339
+13_13_fea.wav,13,male,25,northern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.261
+13_13_hap.wav,13,male,25,northern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,1.723
+13_13_neu.wav,13,male,25,northern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,3.168
+13_13_sad.wav,13,male,25,northern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.666
+13_14_ang.wav,13,male,25,northern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,1.913
+13_14_fea.wav,13,male,25,northern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.582
+13_14_hap.wav,13,male,25,northern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.054
+13_14_neu.wav,13,male,25,northern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,3.054
+13_14_sad.wav,13,male,25,northern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.334
+13_15_ang.wav,13,male,25,northern,15,angry,புத்தகம் மேசையில் உள்ளது.,2.093
+13_15_fea.wav,13,male,25,northern,15,fear,புத்தகம் மேசையில் உள்ளது.,2.617
+13_15_hap.wav,13,male,25,northern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.152
+13_15_neu.wav,13,male,25,northern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.51
+13_15_sad.wav,13,male,25,northern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.505
+13_16_ang.wav,13,male,25,northern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,1.771
+13_16_fea.wav,13,male,25,northern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.542
+13_16_hap.wav,13,male,25,northern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.555
+13_16_neu.wav,13,male,25,northern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.761
+13_16_sad.wav,13,male,25,northern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.359
+13_17_ang.wav,13,male,25,northern,17,angry,எனக்கு வழி தெரியவில்லை.,2.16
+13_17_fea.wav,13,male,25,northern,17,fear,எனக்கு வழி தெரியவில்லை.,2.452
+13_17_hap.wav,13,male,25,northern,17,happy,எனக்கு வழி தெரியவில்லை.,2.237
+13_17_neu.wav,13,male,25,northern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.922
+13_17_sad.wav,13,male,25,northern,17,sad,எனக்கு வழி தெரியவில்லை.,2.018
+13_18_ang.wav,13,male,25,northern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,1.935
+13_18_fea.wav,13,male,25,northern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.411
+13_18_hap.wav,13,male,25,northern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.418
+13_18_neu.wav,13,male,25,northern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.703
+13_18_sad.wav,13,male,25,northern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.372
+13_19_ang.wav,13,male,25,northern,19,angry,அண்ணா எழுந்திருங்கள்,2.125
+13_19_fea.wav,13,male,25,northern,19,fear,அண்ணா எழுந்திருங்கள்,2.244
+13_19_hap.wav,13,male,25,northern,19,happy,அண்ணா எழுந்திருங்கள்,1.859
+13_19_neu.wav,13,male,25,northern,19,neutral,அண்ணா எழுந்திருங்கள்,2.666
+13_19_sad.wav,13,male,25,northern,19,sad,அண்ணா எழுந்திருங்கள்,2.224
+14_10_ang.wav,14,female,25,eastern,10,angry,என் பையை திருப்பிக் கொடு.,2.278
+14_10_fea.wav,14,female,25,eastern,10,fear,என் பையை திருப்பிக் கொடு.,2.291
+14_10_hap.wav,14,female,25,eastern,10,happy,என் பையை திருப்பிக் கொடு.,2.49
+14_10_neu.wav,14,female,25,eastern,10,neutral,என் பையை திருப்பிக் கொடு.,2.275
+14_10_sad.wav,14,female,25,eastern,10,sad,என் பையை திருப்பிக் கொடு.,2.73
+14_11_ang.wav,14,female,25,eastern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,1.968
+14_11_fea.wav,14,female,25,eastern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.81
+14_11_hap.wav,14,female,25,eastern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.211
+14_11_neu.wav,14,female,25,eastern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.449
+14_11_sad.wav,14,female,25,eastern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.709
+14_12_ang.wav,14,female,25,eastern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.14
+14_12_fea.wav,14,female,25,eastern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.569
+14_12_hap.wav,14,female,25,eastern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.059
+14_12_neu.wav,14,female,25,eastern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.225
+14_12_sad.wav,14,female,25,eastern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.825
+14_13_ang.wav,14,female,25,eastern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,1.86
+14_13_fea.wav,14,female,25,eastern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.051
+14_13_hap.wav,14,female,25,eastern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.491
+14_13_neu.wav,14,female,25,eastern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.527
+14_13_sad.wav,14,female,25,eastern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.56
+14_14_ang.wav,14,female,25,eastern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,2.054
+14_14_fea.wav,14,female,25,eastern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.915
+14_14_hap.wav,14,female,25,eastern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.086
+14_14_neu.wav,14,female,25,eastern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.189
+14_14_sad.wav,14,female,25,eastern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.388
+14_15_ang.wav,14,female,25,eastern,15,angry,புத்தகம் மேசையில் உள்ளது.,2.093
+14_15_fea.wav,14,female,25,eastern,15,fear,புத்தகம் மேசையில் உள்ளது.,2.786
+14_15_hap.wav,14,female,25,eastern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.324
+14_15_neu.wav,14,female,25,eastern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.34
+14_15_sad.wav,14,female,25,eastern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.659
+14_16_ang.wav,14,female,25,eastern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.639
+14_16_fea.wav,14,female,25,eastern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.64
+14_16_hap.wav,14,female,25,eastern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,3.308
+14_16_neu.wav,14,female,25,eastern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.811
+14_16_sad.wav,14,female,25,eastern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.672
+14_17_ang.wav,14,female,25,eastern,17,angry,எனக்கு வழி தெரியவில்லை.,2.361
+14_17_fea.wav,14,female,25,eastern,17,fear,எனக்கு வழி தெரியவில்லை.,2.384
+14_17_hap.wav,14,female,25,eastern,17,happy,எனக்கு வழி தெரியவில்லை.,2.2
+14_17_neu.wav,14,female,25,eastern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.175
+14_17_sad.wav,14,female,25,eastern,17,sad,எனக்கு வழி தெரியவில்லை.,2.691
+14_18_ang.wav,14,female,25,eastern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,1.984
+14_18_fea.wav,14,female,25,eastern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.496
+14_18_hap.wav,14,female,25,eastern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,1.966
+14_18_neu.wav,14,female,25,eastern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.706
+14_18_sad.wav,14,female,25,eastern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.522
+14_19_ang.wav,14,female,25,eastern,19,angry,அண்ணா எழுந்திருங்கள்,1.734
+14_19_fea.wav,14,female,25,eastern,19,fear,அண்ணா எழுந்திருங்கள்,2.008
+14_19_hap.wav,14,female,25,eastern,19,happy,அண்ணா எழுந்திருங்கள்,2.102
+14_19_neu.wav,14,female,25,eastern,19,neutral,அண்ணா எழுந்திருங்கள்,1.947
+14_19_sad.wav,14,female,25,eastern,19,sad,அண்ணா எழுந்திருங்கள்,2.518
+15_10_ang.wav,15,female,24,eastern,10,angry,என் பையை திருப்பிக் கொடு.,2.048
+15_10_fea.wav,15,female,24,eastern,10,fear,என் பையை திருப்பிக் கொடு.,2.581
+15_10_hap.wav,15,female,24,eastern,10,happy,என் பையை திருப்பிக் கொடு.,2.432
+15_10_neu.wav,15,female,24,eastern,10,neutral,என் பையை திருப்பிக் கொடு.,2.432
+15_10_sad.wav,15,female,24,eastern,10,sad,என் பையை திருப்பிக் கொடு.,2.603
+15_11_ang.wav,15,female,24,eastern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,2.304
+15_11_fea.wav,15,female,24,eastern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.944
+15_11_hap.wav,15,female,24,eastern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.944
+15_11_neu.wav,15,female,24,eastern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.859
+15_11_sad.wav,15,female,24,eastern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,3.243
+15_12_ang.wav,15,female,24,eastern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.325
+15_12_fea.wav,15,female,24,eastern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,3.136
+15_12_hap.wav,15,female,24,eastern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.624
+15_12_neu.wav,15,female,24,eastern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.731
+15_12_sad.wav,15,female,24,eastern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.816
+15_13_ang.wav,15,female,24,eastern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,2.24
+15_13_fea.wav,15,female,24,eastern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.709
+15_13_hap.wav,15,female,24,eastern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.325
+15_13_neu.wav,15,female,24,eastern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.24
+15_13_sad.wav,15,female,24,eastern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,3.008
+15_14_ang.wav,15,female,24,eastern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,1.984
+15_14_fea.wav,15,female,24,eastern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.24
+15_14_hap.wav,15,female,24,eastern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.347
+15_14_neu.wav,15,female,24,eastern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.24
+15_14_sad.wav,15,female,24,eastern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,3.008
+15_15_ang.wav,15,female,24,eastern,15,angry,புத்தகம் மேசையில் உள்ளது.,2.112
+15_15_fea.wav,15,female,24,eastern,15,fear,புத்தகம் மேசையில் உள்ளது.,3.072
+15_15_hap.wav,15,female,24,eastern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.389
+15_15_neu.wav,15,female,24,eastern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.133
+15_15_sad.wav,15,female,24,eastern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.624
+15_16_ang.wav,15,female,24,eastern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.688
+15_16_fea.wav,15,female,24,eastern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,3.072
+15_16_hap.wav,15,female,24,eastern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.645
+15_16_neu.wav,15,female,24,eastern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.453
+15_16_sad.wav,15,female,24,eastern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,3.072
+15_17_ang.wav,15,female,24,eastern,17,angry,எனக்கு வழி தெரியவில்லை.,2.645
+15_17_fea.wav,15,female,24,eastern,17,fear,எனக்கு வழி தெரியவில்லை.,2.987
+15_17_hap.wav,15,female,24,eastern,17,happy,எனக்கு வழி தெரியவில்லை.,2.731
+15_17_neu.wav,15,female,24,eastern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.603
+15_17_sad.wav,15,female,24,eastern,17,sad,எனக்கு வழி தெரியவில்லை.,2.752
+15_18_ang.wav,15,female,24,eastern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.475
+15_18_fea.wav,15,female,24,eastern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.475
+15_18_hap.wav,15,female,24,eastern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.923
+15_18_neu.wav,15,female,24,eastern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,1.984
+15_18_sad.wav,15,female,24,eastern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.987
+15_19_ang.wav,15,female,24,eastern,19,angry,அண்ணா எழுந்திருங்கள்,2.048
+15_19_fea.wav,15,female,24,eastern,19,fear,அண்ணா எழுந்திருங்கள்,2.389
+15_19_hap.wav,15,female,24,eastern,19,happy,அண்ணா எழுந்திருங்கள்,2.261
+15_19_neu.wav,15,female,24,eastern,19,neutral,அண்ணா எழுந்திருங்கள்,1.813
+15_19_sad.wav,15,female,24,eastern,19,sad,அண்ணா எழுந்திருங்கள்,2.795
+16_10_ang.wav,16,male,25,central,10,angry,என் பையை திருப்பிக் கொடு.,2.537
+16_10_fea.wav,16,male,25,central,10,fear,என் பையை திருப்பிக் கொடு.,2.624
+16_10_hap.wav,16,male,25,central,10,happy,என் பையை திருப்பிக் கொடு.,2.027
+16_10_neu.wav,16,male,25,central,10,neutral,என் பையை திருப்பிக் கொடு.,1.941
+16_10_sad.wav,16,male,25,central,10,sad,என் பையை திருப்பிக் கொடு.,2.411
+16_11_ang.wav,16,male,25,central,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,3.349
+16_11_fea.wav,16,male,25,central,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.159
+16_11_hap.wav,16,male,25,central,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.24
+16_11_neu.wav,16,male,25,central,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.347
+16_11_sad.wav,16,male,25,central,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.453
+16_12_ang.wav,16,male,25,central,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.965
+16_12_fea.wav,16,male,25,central,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.88
+16_12_hap.wav,16,male,25,central,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.283
+16_12_neu.wav,16,male,25,central,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.304
+16_12_sad.wav,16,male,25,central,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,3.179
+16_13_ang.wav,16,male,25,central,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,2.731
+16_13_fea.wav,16,male,25,central,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.048
+16_13_hap.wav,16,male,25,central,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.645
+16_13_neu.wav,16,male,25,central,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,1.877
+16_13_sad.wav,16,male,25,central,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.667
+16_14_ang.wav,16,male,25,central,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,2.389
+16_14_fea.wav,16,male,25,central,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.043
+16_14_hap.wav,16,male,25,central,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.389
+16_14_neu.wav,16,male,25,central,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,1.941
+16_14_sad.wav,16,male,25,central,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,3.221
+16_15_ang.wav,16,male,25,central,15,angry,புத்தகம் மேசையில் உள்ளது.,2.517
+16_15_fea.wav,16,male,25,central,15,fear,புத்தகம் மேசையில் உள்ளது.,2.859
+16_15_hap.wav,16,male,25,central,15,happy,புத்தகம் மேசையில் உள்ளது.,2.944
+16_15_neu.wav,16,male,25,central,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.24
+16_15_sad.wav,16,male,25,central,15,sad,புத்தகம் மேசையில் உள்ளது.,2.987
+16_16_ang.wav,16,male,25,central,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,3.691
+16_16_fea.wav,16,male,25,central,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.24
+16_16_hap.wav,16,male,25,central,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,3.499
+16_16_neu.wav,16,male,25,central,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.56
+16_16_sad.wav,16,male,25,central,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,3.84
+16_17_ang.wav,16,male,25,central,17,angry,எனக்கு வழி தெரியவில்லை.,2.048
+16_17_fea.wav,16,male,25,central,17,fear,எனக்கு வழி தெரியவில்லை.,1.472
+16_17_hap.wav,16,male,25,central,17,happy,எனக்கு வழி தெரியவில்லை.,3.499
+16_17_neu.wav,16,male,25,central,17,neutral,எனக்கு வழி தெரியவில்லை.,2.389
+16_17_sad.wav,16,male,25,central,17,sad,எனக்கு வழி தெரியவில்லை.,2.88
+16_18_ang.wav,16,male,25,central,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.048
+16_18_fea.wav,16,male,25,central,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.603
+16_18_hap.wav,16,male,25,central,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,3.755
+16_18_neu.wav,16,male,25,central,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,1.536
+16_18_sad.wav,16,male,25,central,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,3.627
+16_19_ang.wav,16,male,25,central,19,angry,அண்ணா எழுந்திருங்கள்,2.56
+16_19_fea.wav,16,male,25,central,19,fear,அண்ணா எழுந்திருங்கள்,2.517
+16_19_hap.wav,16,male,25,central,19,happy,அண்ணா எழுந்திருங்கள்,3.136
+16_19_neu.wav,16,male,25,central,19,neutral,அண்ணா எழுந்திருங்கள்,2.325
+16_19_sad.wav,16,male,25,central,19,sad,அண்ணா எழுந்திருங்கள்,3.712
+17_10_ang.wav,17,male,25,northern,10,angry,என் பையை திருப்பிக் கொடு.,2.786
+17_10_fea.wav,17,male,25,northern,10,fear,என் பையை திருப்பிக் கொடு.,2.554
+17_10_hap.wav,17,male,25,northern,10,happy,என் பையை திருப்பிக் கொடு.,2.36
+17_10_neu.wav,17,male,25,northern,10,neutral,என் பையை திருப்பிக் கொடு.,2.843
+17_10_sad.wav,17,male,25,northern,10,sad,என் பையை திருப்பிக் கொடு.,2.872
+17_11_ang.wav,17,male,25,northern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,3.307
+17_11_fea.wav,17,male,25,northern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.981
+17_11_hap.wav,17,male,25,northern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.816
+17_11_neu.wav,17,male,25,northern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.958
+17_11_sad.wav,17,male,25,northern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,3.038
+17_12_ang.wav,17,male,25,northern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,3.761
+17_12_fea.wav,17,male,25,northern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.419
+17_12_hap.wav,17,male,25,northern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,3.361
+17_12_neu.wav,17,male,25,northern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.517
+17_12_sad.wav,17,male,25,northern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.777
+17_13_ang.wav,17,male,25,northern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,3.512
+17_13_fea.wav,17,male,25,northern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,3.183
+17_13_hap.wav,17,male,25,northern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.978
+17_13_neu.wav,17,male,25,northern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.642
+17_13_sad.wav,17,male,25,northern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,3.051
+17_14_ang.wav,17,male,25,northern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,3.334
+17_14_fea.wav,17,male,25,northern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,3.034
+17_14_hap.wav,17,male,25,northern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,3.104
+17_14_neu.wav,17,male,25,northern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,3.796
+17_14_sad.wav,17,male,25,northern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.815
+17_15_ang.wav,17,male,25,northern,15,angry,புத்தகம் மேசையில் உள்ளது.,2.948
+17_15_fea.wav,17,male,25,northern,15,fear,புத்தகம் மேசையில் உள்ளது.,2.721
+17_15_hap.wav,17,male,25,northern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.832
+17_15_neu.wav,17,male,25,northern,15,neutral,புத்தகம் மேசையில் உள்ளது.,3.342
+17_15_sad.wav,17,male,25,northern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.401
+17_16_ang.wav,17,male,25,northern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.532
+17_16_fea.wav,17,male,25,northern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.861
+17_16_hap.wav,17,male,25,northern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.503
+17_16_neu.wav,17,male,25,northern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,4.651
+17_16_sad.wav,17,male,25,northern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.64
+17_17_ang.wav,17,male,25,northern,17,angry,எனக்கு வழி தெரியவில்லை.,2.202
+17_17_fea.wav,17,male,25,northern,17,fear,எனக்கு வழி தெரியவில்லை.,2.975
+17_17_hap.wav,17,male,25,northern,17,happy,எனக்கு வழி தெரியவில்லை.,2.913
+17_17_neu.wav,17,male,25,northern,17,neutral,எனக்கு வழி தெரியவில்லை.,3.086
+17_17_sad.wav,17,male,25,northern,17,sad,எனக்கு வழி தெரியவில்லை.,2.956
+17_18_ang.wav,17,male,25,northern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.49
+17_18_fea.wav,17,male,25,northern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,3.226
+17_18_hap.wav,17,male,25,northern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,3.107
+17_18_neu.wav,17,male,25,northern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,3.277
+17_18_sad.wav,17,male,25,northern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,3.323
+17_19_ang.wav,17,male,25,northern,19,angry,அண்ணா எழுந்திருங்கள்,2.801
+17_19_fea.wav,17,male,25,northern,19,fear,அண்ணா எழுந்திருங்கள்,2.122
+17_19_hap.wav,17,male,25,northern,19,happy,அண்ணா எழுந்திருங்கள்,2.277
+17_19_neu.wav,17,male,25,northern,19,neutral,அண்ணா எழுந்திருங்கள்,2.86
+17_19_sad.wav,17,male,25,northern,19,sad,அண்ணா எழுந்திருங்கள்,2.726
+18_10_ang.wav,18,male,27,eastern,10,angry,என் பையை திருப்பிக் கொடு.,1.963
+18_10_fea.wav,18,male,27,eastern,10,fear,என் பையை திருப்பிக் கொடு.,1.792
+18_10_hap.wav,18,male,27,eastern,10,happy,என் பையை திருப்பிக் கொடு.,1.813
+18_10_neu.wav,18,male,27,eastern,10,neutral,என் பையை திருப்பிக் கொடு.,1.771
+18_10_sad.wav,18,male,27,eastern,10,sad,என் பையை திருப்பிக் கொடு.,1.899
+18_11_ang.wav,18,male,27,eastern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,1.771
+18_11_fea.wav,18,male,27,eastern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,1.621
+18_11_hap.wav,18,male,27,eastern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.24
+18_11_neu.wav,18,male,27,eastern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,1.856
+18_11_sad.wav,18,male,27,eastern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,1.813
+18_12_ang.wav,18,male,27,eastern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.261
+18_12_fea.wav,18,male,27,eastern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,1.792
+18_12_hap.wav,18,male,27,eastern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,1.728
+18_12_neu.wav,18,male,27,eastern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,1.877
+18_12_sad.wav,18,male,27,eastern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.048
+18_13_ang.wav,18,male,27,eastern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,1.941
+18_13_fea.wav,18,male,27,eastern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,1.899
+18_13_hap.wav,18,male,27,eastern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.027
+18_13_neu.wav,18,male,27,eastern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,1.899
+18_13_sad.wav,18,male,27,eastern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,1.749
+18_14_ang.wav,18,male,27,eastern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,1.899
+18_14_fea.wav,18,male,27,eastern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,1.685
+18_14_hap.wav,18,male,27,eastern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,1.749
+18_14_neu.wav,18,male,27,eastern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,1.92
+18_14_sad.wav,18,male,27,eastern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.368
+18_15_ang.wav,18,male,27,eastern,15,angry,புத்தகம் மேசையில் உள்ளது.,1.749
+18_15_fea.wav,18,male,27,eastern,15,fear,புத்தகம் மேசையில் உள்ளது.,1.813
+18_15_hap.wav,18,male,27,eastern,15,happy,புத்தகம் மேசையில் உள்ளது.,1.984
+18_15_neu.wav,18,male,27,eastern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.048
+18_15_sad.wav,18,male,27,eastern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.347
+18_16_ang.wav,18,male,27,eastern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,2.304
+18_16_fea.wav,18,male,27,eastern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.283
+18_16_hap.wav,18,male,27,eastern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.048
+18_16_neu.wav,18,male,27,eastern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.005
+18_16_sad.wav,18,male,27,eastern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,2.325
+18_17_ang.wav,18,male,27,eastern,17,angry,எனக்கு வழி தெரியவில்லை.,2.005
+18_17_fea.wav,18,male,27,eastern,17,fear,எனக்கு வழி தெரியவில்லை.,1.557
+18_17_hap.wav,18,male,27,eastern,17,happy,எனக்கு வழி தெரியவில்லை.,2.069
+18_17_neu.wav,18,male,27,eastern,17,neutral,எனக்கு வழி தெரியவில்லை.,1.856
+18_17_sad.wav,18,male,27,eastern,17,sad,எனக்கு வழி தெரியவில்லை.,1.835
+18_18_ang.wav,18,male,27,eastern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.069
+18_18_fea.wav,18,male,27,eastern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.005
+18_18_hap.wav,18,male,27,eastern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.197
+18_18_neu.wav,18,male,27,eastern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,1.877
+18_18_sad.wav,18,male,27,eastern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.176
+18_19_ang.wav,18,male,27,eastern,19,angry,அண்ணா எழுந்திருங்கள்,1.941
+18_19_fea.wav,18,male,27,eastern,19,fear,அண்ணா எழுந்திருங்கள்,1.984
+18_19_hap.wav,18,male,27,eastern,19,happy,அண்ணா எழுந்திருங்கள்,2.155
+18_19_neu.wav,18,male,27,eastern,19,neutral,அண்ணா எழுந்திருங்கள்,2.027
+18_19_sad.wav,18,male,27,eastern,19,sad,அண்ணா எழுந்திருங்கள்,2.389
+19_10_ang.wav,19,male,25,northern,10,angry,என் பையை திருப்பிக் கொடு.,2.72
+19_10_fea.wav,19,male,25,northern,10,fear,என் பையை திருப்பிக் கொடு.,2.08
+19_10_hap.wav,19,male,25,northern,10,happy,என் பையை திருப்பிக் கொடு.,1.92
+19_10_neu.wav,19,male,25,northern,10,neutral,என் பையை திருப்பிக் கொடு.,2.4
+19_10_sad.wav,19,male,25,northern,10,sad,என் பையை திருப்பிக் கொடு.,2.24
+19_11_ang.wav,19,male,25,northern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,3.36
+19_11_fea.wav,19,male,25,northern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,2.56
+19_11_hap.wav,19,male,25,northern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.72
+19_11_neu.wav,19,male,25,northern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,2.72
+19_11_sad.wav,19,male,25,northern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.88
+19_12_ang.wav,19,male,25,northern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,3.36
+19_12_fea.wav,19,male,25,northern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.56
+19_12_hap.wav,19,male,25,northern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.56
+19_12_neu.wav,19,male,25,northern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,2.4
+19_12_sad.wav,19,male,25,northern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.88
+19_13_ang.wav,19,male,25,northern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,3.2
+19_13_fea.wav,19,male,25,northern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.08
+19_13_hap.wav,19,male,25,northern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,2.56
+19_13_neu.wav,19,male,25,northern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,2.72
+19_13_sad.wav,19,male,25,northern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,2.24
+19_14_ang.wav,19,male,25,northern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,2.72
+19_14_fea.wav,19,male,25,northern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,2.24
+19_14_hap.wav,19,male,25,northern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.08
+19_14_neu.wav,19,male,25,northern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.88
+19_14_sad.wav,19,male,25,northern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.56
+19_15_ang.wav,19,male,25,northern,15,angry,புத்தகம் மேசையில் உள்ளது.,3.36
+19_15_fea.wav,19,male,25,northern,15,fear,புத்தகம் மேசையில் உள்ளது.,2.72
+19_15_hap.wav,19,male,25,northern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.56
+19_15_neu.wav,19,male,25,northern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.56
+19_15_sad.wav,19,male,25,northern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.56
+19_16_ang.wav,19,male,25,northern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,3.52
+19_16_fea.wav,19,male,25,northern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.56
+19_16_hap.wav,19,male,25,northern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.88
+19_16_neu.wav,19,male,25,northern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.88
+19_16_sad.wav,19,male,25,northern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,3.04
+19_17_ang.wav,19,male,25,northern,17,angry,எனக்கு வழி தெரியவில்லை.,2.88
+19_17_fea.wav,19,male,25,northern,17,fear,எனக்கு வழி தெரியவில்லை.,2.24
+19_17_hap.wav,19,male,25,northern,17,happy,எனக்கு வழி தெரியவில்லை.,2.24
+19_17_neu.wav,19,male,25,northern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.72
+19_17_sad.wav,19,male,25,northern,17,sad,எனக்கு வழி தெரியவில்லை.,2.56
+19_18_ang.wav,19,male,25,northern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.88
+19_18_fea.wav,19,male,25,northern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.24
+19_18_hap.wav,19,male,25,northern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,2.72
+19_18_neu.wav,19,male,25,northern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.56
+19_18_sad.wav,19,male,25,northern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,2.72
+19_19_ang.wav,19,male,25,northern,19,angry,அண்ணா எழுந்திருங்கள்,2.88
+19_19_fea.wav,19,male,25,northern,19,fear,அண்ணா எழுந்திருங்கள்,1.92
+19_19_hap.wav,19,male,25,northern,19,happy,அண்ணா எழுந்திருங்கள்,2.24
+19_19_neu.wav,19,male,25,northern,19,neutral,அண்ணா எழுந்திருங்கள்,2.56
+19_19_sad.wav,19,male,25,northern,19,sad,அண்ணா எழுந்திருங்கள்,2.4
+20_10_ang.wav,20,female,25,northern,10,angry,என் பையை திருப்பிக் கொடு.,3.15
+20_10_fea.wav,20,female,25,northern,10,fear,என் பையை திருப்பிக் கொடு.,3.98
+20_10_hap.wav,20,female,25,northern,10,happy,என் பையை திருப்பிக் கொடு.,3.73
+20_10_neu.wav,20,female,25,northern,10,neutral,என் பையை திருப்பிக் கொடு.,3.12
+20_10_sad.wav,20,female,25,northern,10,sad,என் பையை திருப்பிக் கொடு.,3.69
+20_11_ang.wav,20,female,25,northern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,3.64
+20_11_fea.wav,20,female,25,northern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,4.38
+20_11_hap.wav,20,female,25,northern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,3.3
+20_11_neu.wav,20,female,25,northern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,3.56
+20_11_sad.wav,20,female,25,northern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,3.99
+20_12_ang.wav,20,female,25,northern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,2.79
+20_12_fea.wav,20,female,25,northern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,3.61
+20_12_hap.wav,20,female,25,northern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,3.42
+20_12_neu.wav,20,female,25,northern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,3.97
+20_12_sad.wav,20,female,25,northern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,3.64
+20_13_ang.wav,20,female,25,northern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,3.3
+20_13_fea.wav,20,female,25,northern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,4.37
+20_13_hap.wav,20,female,25,northern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,3.48
+20_13_neu.wav,20,female,25,northern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,4.04
+20_13_sad.wav,20,female,25,northern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,3.43
+20_14_ang.wav,20,female,25,northern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,3.0
+20_14_fea.wav,20,female,25,northern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,4.05
+20_14_hap.wav,20,female,25,northern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,3.74
+20_14_neu.wav,20,female,25,northern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,4.06
+20_14_sad.wav,20,female,25,northern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,3.96
+20_15_ang.wav,20,female,25,northern,15,angry,புத்தகம் மேசையில் உள்ளது.,3.45
+20_15_fea.wav,20,female,25,northern,15,fear,புத்தகம் மேசையில் உள்ளது.,4.31
+20_15_hap.wav,20,female,25,northern,15,happy,புத்தகம் மேசையில் உள்ளது.,3.12
+20_15_neu.wav,20,female,25,northern,15,neutral,புத்தகம் மேசையில் உள்ளது.,4.33
+20_15_sad.wav,20,female,25,northern,15,sad,புத்தகம் மேசையில் உள்ளது.,4.02
+20_16_ang.wav,20,female,25,northern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,3.46
+20_16_fea.wav,20,female,25,northern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,4.07
+20_16_hap.wav,20,female,25,northern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,3.48
+20_16_neu.wav,20,female,25,northern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,4.49
+20_16_sad.wav,20,female,25,northern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,4.84
+20_17_ang.wav,20,female,25,northern,17,angry,எனக்கு வழி தெரியவில்லை.,3.23
+20_17_fea.wav,20,female,25,northern,17,fear,எனக்கு வழி தெரியவில்லை.,3.47
+20_17_hap.wav,20,female,25,northern,17,happy,எனக்கு வழி தெரியவில்லை.,3.16
+20_17_neu.wav,20,female,25,northern,17,neutral,எனக்கு வழி தெரியவில்லை.,4.17
+20_17_sad.wav,20,female,25,northern,17,sad,எனக்கு வழி தெரியவில்லை.,3.45
+20_18_ang.wav,20,female,25,northern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,3.19
+20_18_fea.wav,20,female,25,northern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,3.85
+20_18_hap.wav,20,female,25,northern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,3.14
+20_18_neu.wav,20,female,25,northern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,4.27
+20_18_sad.wav,20,female,25,northern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,4.41
+20_19_ang.wav,20,female,25,northern,19,angry,அண்ணா எழுந்திருங்கள்,2.87
+20_19_fea.wav,20,female,25,northern,19,fear,அண்ணா எழுந்திருங்கள்,3.9
+20_19_hap.wav,20,female,25,northern,19,happy,அண்ணா எழுந்திருங்கள்,3.18
+20_19_neu.wav,20,female,25,northern,19,neutral,அண்ணா எழுந்திருங்கள்,2.89
+20_19_sad.wav,20,female,25,northern,19,sad,அண்ணா எழுந்திருங்கள்,3.81
+21_10_ang.wav,21,female,25,northern,10,angry,என் பையை திருப்பிக் கொடு.,2.24
+21_10_fea.wav,21,female,25,northern,10,fear,என் பையை திருப்பிக் கொடு.,3.456
+21_10_hap.wav,21,female,25,northern,10,happy,என் பையை திருப்பிக் கொடு.,2.197
+21_10_neu.wav,21,female,25,northern,10,neutral,என் பையை திருப்பிக் கொடு.,3.136
+21_10_sad.wav,21,female,25,northern,10,sad,என் பையை திருப்பிக் கொடு.,3.157
+21_11_ang.wav,21,female,25,northern,11,angry,எல்லோரும் தவறு செய்கிறார்கள்.,3.051
+21_11_fea.wav,21,female,25,northern,11,fear,எல்லோரும் தவறு செய்கிறார்கள்.,3.392
+21_11_hap.wav,21,female,25,northern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.496
+21_11_neu.wav,21,female,25,northern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,3.136
+21_11_sad.wav,21,female,25,northern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,3.115
+21_12_ang.wav,21,female,25,northern,12,angry,நீ இப்போது வளர்ந்துவிட்டாய்.,3.499
+21_12_fea.wav,21,female,25,northern,12,fear,நீ இப்போது வளர்ந்துவிட்டாய்.,2.688
+21_12_hap.wav,21,female,25,northern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,2.517
+21_12_neu.wav,21,female,25,northern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,3.285
+21_12_sad.wav,21,female,25,northern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,3.691
+21_13_ang.wav,21,female,25,northern,13,angry,நான் அதை பார்த்து கொள்கிறேன்.,3.179
+21_13_fea.wav,21,female,25,northern,13,fear,நான் அதை பார்த்து கொள்கிறேன்.,2.795
+21_13_hap.wav,21,female,25,northern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,3.051
+21_13_neu.wav,21,female,25,northern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,3.349
+21_13_sad.wav,21,female,25,northern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,3.648
+21_14_ang.wav,21,female,25,northern,14,angry,நீங்கள் எங்கு போகிறீர்கள்?,3.093
+21_14_fea.wav,21,female,25,northern,14,fear,நீங்கள் எங்கு போகிறீர்கள்?,3.008
+21_14_hap.wav,21,female,25,northern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,2.603
+21_14_neu.wav,21,female,25,northern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.859
+21_14_sad.wav,21,female,25,northern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,2.944
+21_15_ang.wav,21,female,25,northern,15,angry,புத்தகம் மேசையில் உள்ளது.,3.84
+21_15_fea.wav,21,female,25,northern,15,fear,புத்தகம் மேசையில் உள்ளது.,3.584
+21_15_hap.wav,21,female,25,northern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.624
+21_15_neu.wav,21,female,25,northern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.987
+21_15_sad.wav,21,female,25,northern,15,sad,புத்தகம் மேசையில் உள்ளது.,3.285
+21_16_ang.wav,21,female,25,northern,16,angry,ரயில் மாலை 5 மணிக்கு வரும்.,3.307
+21_16_fea.wav,21,female,25,northern,16,fear,ரயில் மாலை 5 மணிக்கு வரும்.,2.603
+21_16_hap.wav,21,female,25,northern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,3.243
+21_16_neu.wav,21,female,25,northern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,3.733
+21_16_sad.wav,21,female,25,northern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,3.797
+21_17_ang.wav,21,female,25,northern,17,angry,எனக்கு வழி தெரியவில்லை.,2.944
+21_17_fea.wav,21,female,25,northern,17,fear,எனக்கு வழி தெரியவில்லை.,2.709
+21_17_hap.wav,21,female,25,northern,17,happy,எனக்கு வழி தெரியவில்லை.,2.603
+21_17_neu.wav,21,female,25,northern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.795
+21_17_sad.wav,21,female,25,northern,17,sad,எனக்கு வழி தெரியவில்லை.,2.688
+21_18_ang.wav,21,female,25,northern,18,angry,நான் உன்னை சந்திக்க வேண்டும்.,2.944
+21_18_fea.wav,21,female,25,northern,18,fear,நான் உன்னை சந்திக்க வேண்டும்.,2.581
+21_18_hap.wav,21,female,25,northern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,3.093
+21_18_neu.wav,21,female,25,northern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.944
+21_18_sad.wav,21,female,25,northern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,3.349
+21_19_ang.wav,21,female,25,northern,19,angry,அண்ணா எழுந்திருங்கள்,2.304
+21_19_fea.wav,21,female,25,northern,19,fear,அண்ணா எழுந்திருங்கள்,3.136
+21_19_hap.wav,21,female,25,northern,19,happy,அண்ணா எழுந்திருங்கள்,2.496
+21_19_neu.wav,21,female,25,northern,19,neutral,அண்ணா எழுந்திருங்கள்,3.093
+21_19_sad.wav,21,female,25,northern,19,sad,அண்ணா எழுந்திருங்கள்,3.136
+22_10_hap.wav,22,female,25,eastern,10,happy,என் பையை திருப்பிக் கொடு.,2.645
+22_10_neu.wav,22,female,25,eastern,10,neutral,என் பையை திருப்பிக் கொடு.,2.944
+22_10_sad.wav,22,female,25,eastern,10,sad,என் பையை திருப்பிக் கொடு.,2.773
+22_11_hap.wav,22,female,25,eastern,11,happy,எல்லோரும் தவறு செய்கிறார்கள்.,2.603
+22_11_neu.wav,22,female,25,eastern,11,neutral,எல்லோரும் தவறு செய்கிறார்கள்.,4.16
+22_11_sad.wav,22,female,25,eastern,11,sad,எல்லோரும் தவறு செய்கிறார்கள்.,2.688
+22_12_hap.wav,22,female,25,eastern,12,happy,நீ இப்போது வளர்ந்துவிட்டாய்.,3.051
+22_12_neu.wav,22,female,25,eastern,12,neutral,நீ இப்போது வளர்ந்துவிட்டாய்.,3.008
+22_12_sad.wav,22,female,25,eastern,12,sad,நீ இப்போது வளர்ந்துவிட்டாய்.,2.624
+22_13_hap.wav,22,female,25,eastern,13,happy,நான் அதை பார்த்து கொள்கிறேன்.,3.392
+22_13_neu.wav,22,female,25,eastern,13,neutral,நான் அதை பார்த்து கொள்கிறேன்.,3.563
+22_13_sad.wav,22,female,25,eastern,13,sad,நான் அதை பார்த்து கொள்கிறேன்.,3.2
+22_14_hap.wav,22,female,25,eastern,14,happy,நீங்கள் எங்கு போகிறீர்கள்?,3.605
+22_14_neu.wav,22,female,25,eastern,14,neutral,நீங்கள் எங்கு போகிறீர்கள்?,2.112
+22_14_sad.wav,22,female,25,eastern,14,sad,நீங்கள் எங்கு போகிறீர்கள்?,3.029
+22_15_hap.wav,22,female,25,eastern,15,happy,புத்தகம் மேசையில் உள்ளது.,2.773
+22_15_neu.wav,22,female,25,eastern,15,neutral,புத்தகம் மேசையில் உள்ளது.,2.539
+22_15_sad.wav,22,female,25,eastern,15,sad,புத்தகம் மேசையில் உள்ளது.,2.475
+22_16_hap.wav,22,female,25,eastern,16,happy,ரயில் மாலை 5 மணிக்கு வரும்.,2.688
+22_16_neu.wav,22,female,25,eastern,16,neutral,ரயில் மாலை 5 மணிக்கு வரும்.,2.475
+22_16_sad.wav,22,female,25,eastern,16,sad,ரயில் மாலை 5 மணிக்கு வரும்.,3.008
+22_17_hap.wav,22,female,25,eastern,17,happy,எனக்கு வழி தெரியவில்லை.,2.56
+22_17_neu.wav,22,female,25,eastern,17,neutral,எனக்கு வழி தெரியவில்லை.,2.816
+22_17_sad.wav,22,female,25,eastern,17,sad,எனக்கு வழி தெரியவில்லை.,4.971
+22_18_hap.wav,22,female,25,eastern,18,happy,நான் உன்னை சந்திக்க வேண்டும்.,3.776
+22_18_neu.wav,22,female,25,eastern,18,neutral,நான் உன்னை சந்திக்க வேண்டும்.,2.752
+22_18_sad.wav,22,female,25,eastern,18,sad,நான் உன்னை சந்திக்க வேண்டும்.,3.243
+22_19_hap.wav,22,female,25,eastern,19,happy,அண்ணா எழுந்திருங்கள்,3.691
+22_19_neu.wav,22,female,25,eastern,19,neutral,அண்ணா எழுந்திருங்கள்,4.011
+22_19_sad.wav,22,female,25,eastern,19,sad,அண்ணா எழுந்திருங்கள்,2.56

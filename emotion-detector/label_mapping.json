@@ -1,0 +1,7 @@
+{
+    "CONV": "normal-conv",
+    "HAPPY": "normal-happy",
+    "ANGER": "abnormal-angry",
+    "FEAR": "abnormal-fear",
+    "SAD": "abnormal-sad"
+}

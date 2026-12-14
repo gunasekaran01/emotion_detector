@@ -1,0 +1,8 @@
+torch
+transformers
+librosa
+numpy
+joblib
+scikit-learn
+soundfile
+gradio

@@ -1,0 +1,23 @@
+{
+    "base_model": "facebook/wav2vec2-xls-r-300m",
+    "sample_rate": 16000,
+    "pooling": "mean_std",
+    "embedding_dimension": 2048,
+    "classifier": "logreg (StandardScaler + LogisticRegression)",
+    "classifier_C": 1,
+    "classes": [
+        "abnormal-angry",
+        "abnormal-fear",
+        "abnormal-sad",
+        "normal-conv",
+        "normal-happy"
+    ],
+    "test_accuracy": 0.3731,
+    "test_macro_f1": 0.4026,
+    "classifier_params": {
+        "clf__C": "10"
+    },
+    "training_files": 901,
+    "augmentation": true,
+    "trained_on": "2026-12-11 00:58"
+}

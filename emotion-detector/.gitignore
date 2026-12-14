@@ -1,0 +1,36 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Large model weights (re-download from Hugging Face) ----------
+# xlsr_model/ holds facebook/wav2vec2-xls-r-300m (~1.2 GB, too big for GitHub)
+xlsr_model/
+
+# ---------- Generated / cache files ----------
+embeddings_cache.joblib
+logistic_regression_backup_*.pkl
+
+# ---------- Gradio ----------
+.gradio/
+flagged/
+
+# ---------- Datasets (uncomment if you don't want to commit audio) ----------
+# training_audio/
+# audio/
+# *.wav
+# *.mp3
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
